@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#f8c95c" />
+    <meta name="description" content="摩羯座专属的今日运势、幸运颜色、幸运号码、行动建议和轻松小游戏。" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="zh_CN" />
+    <meta property="og:site_name" content="摩羯今日份" />
+    <meta property="og:title" content="摩羯今日份｜稳稳向前，好事正在靠近" />
+    <meta property="og:description" content="今天的幸运颜色、号码、行动建议和三款好运小游戏。" />
+    <meta property="og:image" content="./og.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <title>摩羯今日份｜可爱阳光的每日好运指南</title>
+    <link rel="stylesheet" href="./styles.css" />
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div class="site-page">
+      <header class="topbar" aria-label="页面标题栏">
+        <a class="brand" href="#today" aria-label="回到今日运势">
+          <span class="brand-mark" aria-hidden="true"></span>
+          <span>摩羯今日份</span>
+        </a>
+        <nav class="mini-nav" aria-label="页面导航">
+          <a href="#today">今日指引</a>
+          <a href="#playground">好运游乐园</a>
+        </nav>
+        <div class="today-pill">
+          <span class="sun-dot" aria-hidden="true"></span>
+          <time id="date-label">正在读取今天</time>
+        </div>
+      </header>
+
+      <main>
+        <section class="hero-grid" id="today" aria-label="今日摩羯座运势">
+          <div>
+            <article class="paper-card hero-card">
+              <span class="tape tape-hero" aria-hidden="true"></span>
+              <span class="doodle-sun" aria-hidden="true"><i></i></span>
+              <div class="eyebrow">CAPRICORN · <span id="trend-label">今日走势</span></div>
+              <h1><span id="headline-top">稳稳向前，</span><br /><em id="headline-main">好运正在加载</em></h1>
+              <p class="hero-copy" id="summary">正在为今天装进口袋里的好运。</p>
+              <div class="daily-refresh-note">
+                <span aria-hidden="true">↻</span>
+                每日 00:00 按你的本地日期刷新整套走势
+              </div>
+              <div class="hero-bottom">
+                <div class="score-wrap" id="score-wrap" aria-label="整体运势">
+                  <div class="score-ring" id="score-ring"><strong id="score">--</strong><span>分</span></div>
+                  <div class="score-label"><span>整体运势</span><strong id="score-trend">加载中</strong></div>
+                </div>
+                <button class="sun-button" id="draw-fortune" type="button">抽一张好运小签 <span aria-hidden="true">✦</span></button>
+              </div>
+            </article>
+
+            <div class="luck-strip" aria-label="今日幸运元素">
+              <article class="luck-chip">
+                <span class="chip-icon chip-green" id="lucky-color-icon" aria-hidden="true">☀</span>
+                <small>幸运颜色</small><strong id="lucky-color">--</strong>
+              </article>
+              <article class="luck-chip">
+                <span class="chip-icon chip-yellow" aria-hidden="true">#</span>
+                <small>幸运号码</small><strong id="lucky-number">--</strong>
+              </article>
+              <article class="luck-chip">
+                <span class="chip-icon chip-pink" aria-hidden="true">⌁</span>
+                <small>幸运时刻</small><strong id="lucky-time">--:--</strong>
+              </article>
+            </div>
+          </div>
+
+          <aside class="right-stack" aria-label="今日详细指引">
+            <section class="paper-card meter-card">
+              <div class="section-heading">
+                <div><span class="section-kicker">TODAY'S ENERGY</span><h2>状态刻度</h2></div>
+                <span class="sticker-note" id="energy-sticker">加载中</span>
+              </div>
+              <div class="meter-list" id="meter-list"></div>
+            </section>
+            <div class="notes-grid" id="notes-grid"></div>
+          </aside>
+        </section>
+
+        <section class="guidance-grid" aria-label="今日宜忌与寄语">
+          <article class="paper-card dos-card">
+            <div class="do-block">
+              <span class="do-mark do-yes" aria-hidden="true">宜</span>
+              <div><h3 id="do-title">稳稳开始</h3><p id="do-copy">今天的提示正在路上。</p></div>
+            </div>
+            <div class="paper-divider" aria-hidden="true"></div>
+            <div class="do-block">
+              <span class="do-mark do-no" aria-hidden="true">忌</span>
+              <div><h3 id="dont-title">过度内耗</h3><p id="dont-copy">给自己多一点耐心。</p></div>
+            </div>
+          </article>
+          <article class="paper-card quote-card">
+            <span class="quote-mark" aria-hidden="true">“</span>
+            <div><p id="quote">慢慢来，今天也会有好事发生。</p><span>今日一句 · 写给认真生活的你</span></div>
+          </article>
+        </section>
+
+        <section class="playground-section" id="playground">
+          <div class="playground-title">
+            <div>
+              <span class="section-kicker">LUCKY PLAYGROUND</span>
+              <h2>好运游乐园</h2>
+              <p id="playground-copy">不用想太多，凭第一感觉玩一局。</p>
+            </div>
+            <span class="play-sticker">今日份 · <span id="play-sticker">好运加载中</span></span>
+          </div>
+
+          <div class="game-grid">
+            <article class="paper-card game-card color-game">
+              <span class="game-number">01</span>
+              <div class="game-heading">
+                <span class="game-icon" aria-hidden="true">◐</span>
+                <div><h3>幸运色翻翻牌</h3><p>选一张最顺眼的色卡</p></div>
+              </div>
+              <div class="color-card-row" id="color-card-row"></div>
+              <div class="game-result" id="color-result" aria-live="polite"><span>你的第一眼，会选哪一张？</span></div>
+            </article>
+
+            <article class="paper-card game-card climb-game">
+              <span class="game-number">02</span>
+              <div class="game-heading">
+                <span class="game-icon" aria-hidden="true">♑</span>
+                <div><h3>摩羯登顶挑战</h3><p>10 秒钟，一步一步向上</p></div>
+              </div>
+              <div class="mountain-stage" id="climb-stage" aria-label="当前攀登 0 步">
+                <span class="peak-flag" aria-hidden="true">✦</span>
+                <div class="mountain-shape" aria-hidden="true"></div>
+                <span class="tiny-goat" id="tiny-goat" aria-hidden="true">♑</span>
+                <div class="game-timer" id="climb-timer">0步</div>
+              </div>
+              <button class="game-button" id="climb-button" type="button">开始登顶</button>
+              <div class="game-result" id="climb-result" aria-live="polite">今天适合稳住节奏，再一步一步向上。</div>
+            </article>
+
+            <article class="paper-card game-card number-game">
+              <span class="game-number">03</span>
+              <div class="game-heading">
+                <span class="game-icon" aria-hidden="true">#</span>
+                <div><h3>数字碰碰乐</h3><p id="number-description">在数字堆里捕捉今日幸运号码</p></div>
+              </div>
+              <div class="number-meta">
+                <span>找到 <strong id="number-score">0</strong> 个</span>
+                <span id="number-meta-target">目标 --</span>
+              </div>
+              <div class="number-board" id="number-board" aria-label="数字游戏区域"></div>
+              <button class="game-button" id="number-button" type="button">开始捕捉</button>
+              <div class="game-result" id="number-result" aria-live="polite">找得越多，今天的好运浓度越高。</div>
+            </article>
+          </div>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <span class="footer-mark" aria-hidden="true">♑</span>
+        <p>轻松看看，开心就好 · 今日运势仅供娱乐</p>
+        <a href="#today">回到今天 ↑</a>
+      </footer>
+
+      <button class="protagonist" id="omgpp-button" type="button" aria-label="主人公 omgpp，点击查看今日鼓励">
+        <span class="protagonist-speech" id="omgpp-speech">今天也要稳稳发光！</span>
+        <span class="protagonist-avatar" aria-hidden="true">
+          <i class="horn horn-left"></i><i class="horn horn-right"></i><b>♑</b>
+        </span>
+        <span class="protagonist-name">主人公 <strong>omgpp</strong></span>
+      </button>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </div>
+  </body>
+</html>
